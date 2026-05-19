@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emergency 911 - Симулятор Диспетчера</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="map-section">
+            <canvas id="gameCanvas" width="600" height="600"></canvas>
+        </div>
+
+        <div class="ui-section">
+            <h2>Emergency 911</h2>
+            
+            <div class="dashboard-panel">
+                <h3>Статус екіпажу:</h3>
+                <p>Паливо: <span id="fuelStatus">100%</span></p>
+            </div>
+
+            <div class="controls-panel">
+                <h3>Управління:</h3>
+                <button id="startCallBtn">Згенерувати виклик</button>
+            </div>
+
+            <div class="log-panel">
+                <h3>Журнал подій:</h3>
+                <ul id="eventLogs">
+                    <li>Систему ініціалізовано. Очікування викликів...</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div id="dialoguePanel" style="display: none;">
+        <div class="dialogue-box">
+            <h3 id="dialogueTitle">Увага!</h3>
+            <p id="callerText" class="caller-text"></p>
+            <div class="choices-container">
+                <button id="choice1Btn" class="choice-btn"></button>
+                <button id="choice2Btn" class="choice-btn"></button>
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>

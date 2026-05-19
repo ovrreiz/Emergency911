@@ -1,0 +1,185 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #0d0d13;
+    color: #ffffff;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.game-container {
+    display: flex;
+    flex-direction: row;
+    background: #14141f;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
+    border: 1px solid #2a2a40;
+}
+
+.map-section {
+    background-color: #000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+canvas {
+    display: block;
+    background-color: #1a1a1a;
+}
+
+.ui-section {
+    width: 320px;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    border-left: 1px solid #2a2a40;
+}
+
+.ui-section h2 {
+    margin: 0;
+    color: #4da6ff;
+    font-size: 24px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-bottom: 2px solid #4da6ff;
+    padding-bottom: 10px;
+}
+
+.dashboard-panel, .controls-panel, .log-panel {
+    background: #1c1c2b;
+    padding: 15px;
+    border-radius: 8px;
+    border: 1px solid #2a2a40;
+}
+
+.ui-section h3 {
+    margin-top: 0;
+    margin-bottom: 10px;
+    font-size: 14px;
+    color: #8c8ca3;
+    text-transform: uppercase;
+}
+
+.dashboard-panel p {
+    margin: 5px 0;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+#fuelStatus {
+    color: #26d07c;
+}
+
+#startCallBtn {
+    width: 100%;
+    padding: 12px;
+    background-color: #4da6ff;
+    color: #000000;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+#startCallBtn:hover {
+    background-color: #80bfff;
+}
+
+#startCallBtn:disabled {
+    background-color: #2a2a40;
+    color: #585870;
+    cursor: not-allowed;
+}
+
+.log-panel {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    max-height: 200px;
+}
+
+#eventLogs {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    overflow-y: auto;
+    font-size: 12px;
+    font-family: monospace;
+    color: #a0a0b8;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+#eventLogs li {
+    border-bottom: 1px solid #222233;
+    padding-bottom: 4px;
+}
+
+#dialoguePanel {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.75);
+    z-index: 9999;
+}
+
+.dialogue-box {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: #1a1a26;
+    border: 2px solid #4da6ff;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    width: 90%;
+    max-width: 480px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.7), 0 0 25px rgba(77, 166, 255, 0.3);
+    color: white;
+}
+
+.dialogue-box h3 {
+    margin-top: 0;
+    color: #ff4d4d;
+}
+
+.caller-text {
+    font-size: 16px;
+    line-height: 1.5;
+    margin-bottom: 25px;
+    font-style: italic;
+    color: #e6e6ff;
+}
+
+.choice-btn {
+    display: block;
+    width: 100%;
+    margin: 10px 0;
+    padding: 12px;
+    background-color: #252538;
+    color: white;
+    border: 1px solid #4da6ff;
+    cursor: pointer;
+    border-radius: 8px;
+    font-size: 14px;
+    transition: 0.2s;
+    text-align: left;
+}
+
+.choice-btn:hover {
+    background-color: #4da6ff;
+    color: black;
+    font-weight: bold;
+}
